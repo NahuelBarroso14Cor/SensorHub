@@ -1,0 +1,57 @@
+# =====================================
+# Firmware - MicroPython
+# =====================================
+
+# Configuración privada
+firmware/config.py
+
+# Archivos de prueba con credenciales
+firmware/test_wifi.py
+firmware/test_http.py
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# =====================================
+# Variables de entorno
+# =====================================
+
+.env
+.env.*
+!.env.example
+
+# =====================================
+# Node.js
+# =====================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================================
+# Frontend - React y Vite
+# =====================================
+
+dist/
+dist-ssr/
+.vite/
+
+# =====================================
+# Testing
+# =====================================
+
+coverage/
+
+# =====================================
+# Editores y sistemas operativos
+# =====================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
