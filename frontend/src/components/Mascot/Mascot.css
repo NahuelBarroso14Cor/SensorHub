@@ -1,0 +1,129 @@
+/* Comportamiento normal */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Calor */
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Frío */
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(-3px);
+    }
+
+    50% {
+        transform: translateX(3px);
+    }
+}
+
+/* Respiración mientras duerme */
+
+@keyframes breathe {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+}
+
+/* Gotas de sudor */
+
+@keyframes sweat {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+}
+
+/* Letras Z mientras duerme */
+
+@keyframes sleep {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+}
+
+/* Asignación de animaciones */
+
+.mascot-happy {
+    animation: float 3s ease-in-out infinite;
+}
+
+.mascot-hot {
+    animation: bounce 0.7s ease-in-out infinite;
+}
+
+.mascot-cold {
+    animation: shake 0.15s linear infinite;
+}
+
+.mascot-humid {
+    animation: float 4s ease-in-out infinite;
+}
+
+.mascot-sleeping {
+    animation: breathe 3s ease-in-out infinite;
+}
+
+.mascot-offline {
+    opacity: 0.6;
+}
+
+.mascot-sweat {
+    animation: sweat 1.5s linear infinite;
+}
+
+.mascot-zzz {
+    animation: sleep 2s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mascot-happy,
+    .mascot-hot,
+    .mascot-cold,
+    .mascot-humid,
+    .mascot-sleeping,
+    .mascot-sweat,
+    .mascot-zzz {
+        animation: none;
+    }
+}

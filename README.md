@@ -563,3 +563,27 @@ Pendiente de definición.
 ---
 
 **SensorHub – Connecting the physical world with software.**
+
+
+## V1.1 — Interactive Environmental Assistant (Hubby)
+
+### New features
+
+- Interactive SVG mascot that reacts to real environmental measurements.
+- Dynamic facial expressions and CSS animations.
+- Temperature-based reactions: heat, cold and comfortable conditions.
+- Humidity-based reactions with animated water droplets.
+- Sleep mode triggered by low luminosity.
+- Dynamic background gradients combining temperature and luminosity.
+- Tailwind CSS integration.
+- Reusable utility functions for environmental states and colors.
+- Improved visual contrast and readability.
+
+All environmental reactions are driven by real measurements collected by the ESP32, BME280 and BH1750 sensors.
+
+### Next steps
+
+- Device disconnection detection.
+- Configurable environmental thresholds.
+- Smart alert system.
+- Virtual room representation.

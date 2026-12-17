@@ -1,4 +1,7 @@
 import { useState, useEffect } from "react";
+import Mascot from "./components/Mascot/Mascot.jsx";
+import { getEnvironmentColors } from "./utils/getEnvironmentColors.js";
+
 
 import {
     Thermometer,
@@ -21,6 +24,9 @@ function App() {
     const [error, setError] = useState(null);
 
     const measurement = measurements[0] ?? null;
+
+    const { temperatureColor, luminosityColor } = getEnvironmentColors(measurement);
+
 
     useEffect(() => {
 
@@ -82,6 +88,17 @@ function App() {
                 <Cpu size={36} />
 
             </header>
+
+            <section 
+                className="my-6 rounded-2xl shadow-sm overflow-hidden"
+                style = { { background: `linear-gradient(
+                            135deg,
+                            ${temperatureColor},
+                            ${luminosityColor}
+                )`}}
+            >
+                <Mascot measurement={measurement}/>
+            </section>
 
             <section className="device-info">
 
